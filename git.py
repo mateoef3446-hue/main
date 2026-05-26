@@ -1,0 +1,1 @@
+print("hola itec 2026") 
